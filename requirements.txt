@@ -1,0 +1,6 @@
+# BankrollMark runtime dependencies: none.
+# The tool itself is a single Python file that imports only the standard
+# library, so nothing here is needed to run `python3 bankrollmark.py`.
+#
+# The only pinned requirement is the test runner used by `python3 -m pytest`.
+pytest==8.3.4
